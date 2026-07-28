@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+void computeCircle(float& a, float& c, float r) {
+    a = 3.14159f * r * r;
+    c = 2 * 3.14159f * r;
+}
+
+int main() {
+    float area, circum;
+    computeCircle(area, circum, 5.0f);
+    cout << "Area: " << area << endl;
+    cout << "Circumference: " << circum << endl;
+    return 0;
+}
